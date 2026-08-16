@@ -84,7 +84,7 @@ A interface é um chat simples, criado com Streamlit, acessível via navegador.
 
 ```bash
 # 1. Clone o repositório
-git clone https://github.com/[PREENCHER-SEU-USUARIO]/agente-rag-stanford.git
+git clone https://github.com/thiagoribeiroosilva/-agente-rag-stanford.git
 cd agente-rag-stanford
 
 # 2. Crie e ative um ambiente virtual
@@ -112,11 +112,21 @@ A aplicação abrirá automaticamente em `http://localhost:8501`.
 
 ## 🎥 Demonstração da Aplicação
 
-[PREENCHER: adicionar aqui um GIF ou screenshots mostrando o chat funcionando]
+![Demonstração do chat funcionando](screenshots/demonstracao.png)
 
 ## ☁️ Aplicação em Produção (Oracle Cloud Infrastructure)
 
-[PREENCHER: adicionar aqui o link da aplicação rodando na OCI e/ou screenshot]
+A aplicação está publicada em uma VM (Compute Instance) na Oracle Cloud Infrastructure, rodando de forma permanente via `systemd`.
+
+🔗 **Acesse a aplicação:** http://144.22.216.6:8501
+
+![Instância rodando na OCI](screenshots/oci-deploy.png)
+
+**Detalhes técnicos do deploy:**
+- Instância: `VM.Standard.E2.1.Micro` (Always Free Tier)
+- Sistema operacional: Ubuntu 24.04
+- Região: São Paulo (sa-saopaulo-1)
+- A aplicação roda como serviço systemd (`agente-rag.service`), reiniciando automaticamente em caso de falha
 
 ## 📂 Estrutura do Projeto
 agente-rag-stanford/
